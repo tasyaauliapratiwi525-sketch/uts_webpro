@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>THE GOLDEN PALETTE</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>THE GOLDEN PALETTE</h1>
+      <nav>
+        <a href="#menu">Menu</a>
+        <a href="#form">Reservasi</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero">
+        <h2>Luxury Dining Experience</h2>
+        <p>Rasakan kemewahan dalam setiap hidangan</p>
+      </section>
+
+      <section id="menu">
+        <h2>Our Exquisite Menu</h2>
+
+        <div class="menu-container" id="menuContainer"></div>
+      </section>
+
+      <section id="form">
+        <h2>Member Registration</h2>
+
+        <form id="formReg">
+          <input type="text" id="nama" placeholder="Full Name" required />
+          <small class="error"></small>
+
+          <input type="email" id="email" placeholder="Email Address" required />
+          <small class="error"></small>
+
+          <input type="password" id="password" placeholder="Password" required />
+          <small class="error"></small>
+
+          <input type="number" id="telepon" placeholder="Phone Number (Positive Only)" required />
+          <small class="error"></small>
+
+          <select id="kategori">
+            <option value="">Select Membership Tier</option>
+            <option>VIP</option>
+            <option>Regular</option>
+          </select>
+
+          <button type="submit">Join Excellence</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 The Golden Palette Luxury Restaurant. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
